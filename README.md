@@ -313,12 +313,3 @@ This project is licensed under the MIT License.
 Harshan — https://github.com/Harshan07-web
 
 ---
-
-### Items you may want to add
-
-- The `web-frontend/` directory is a static HTML/JS frontend. Add a README inside `web-frontend/` explaining how to connect it to the backend and which API endpoints it consumes.
-- Add a `docker-compose.yml` to spin up MySQL, Ganache, and the FastAPI backend with one command.
-- Add a GitHub Actions workflow that lints the Python code and runs `scripts/test_flow.py`.
-- Add screenshots of the web frontend showing the manufacturer, distributor, pharmacy, and patient panels.
-- Add a `CONTRIBUTING.md` with guidelines for smart contract changes and frontend development.
-- Ensure `abi.json` and `.env` are listed in `.gitignore` so secrets and contract artifacts are never committed.
